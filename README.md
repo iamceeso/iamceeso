@@ -18,7 +18,7 @@ I build systems focused on reliability, billing, authentication, monitoring, and
 * **SaasPHP** - PHP SaaS starter kit with authentication, billing, teams, subscriptions, and admin tooling.
   https://saasphp.com
 
-### 🟡 Pending Release
+### Pending Release
 
 * **VeriKit** `🟡 Coming Soon` - TypeScript-first resource framework for building forms, tables, validation, permissions, APIs, actions, and UI from a single typed model.
   https://verikit.dev
