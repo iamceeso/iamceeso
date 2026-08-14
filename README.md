@@ -4,6 +4,12 @@ I build systems focused on reliability, billing, authentication, monitoring, and
 
 ## Projects
 
+### Pending Release
+
+* **VeriKit** `🟡 Join the waitlist` - TypeScript-first resource framework for building forms, tables, validation, permissions, APIs, actions, and UI from a single typed model.
+  https://verikit.dev
+  
+
 ### Actively Maintained
 
 * **Chikaima** - A private AI workspace to upload media, chat with your models, and retrieve answers.
@@ -17,11 +23,6 @@ I build systems focused on reliability, billing, authentication, monitoring, and
 
 * **SaasPHP** - PHP SaaS starter kit with authentication, billing, teams, subscriptions, and admin tooling.
   https://saasphp.com
-
-### Pending Release
-
-* **VeriKit** `🟡 Coming Soon` - TypeScript-first resource framework for building forms, tables, validation, permissions, APIs, actions, and UI from a single typed model.
-  https://verikit.dev
 
 
 ### Support and Bug Fixes Only
