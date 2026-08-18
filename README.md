@@ -4,19 +4,16 @@ I build systems focused on reliability, billing, authentication, monitoring, and
 
 ## Projects
 
-### Pending Release
-
-* **VeriKit** `🟡 Join the waitlist` - TypeScript-first resource framework for building forms, tables, validation, permissions, APIs, actions, and UI from a single typed model.
-  https://verikit.dev
-  
-
 ### Actively Maintained
 
-* **Chikaima** - A private AI workspace to upload media, chat with your models, and retrieve answers.
-  https://www.chikaima.com
+* **VeriKit** - TypeScript-first resource framework for building forms, tables, validation, permissions, APIs, actions, and UI from a single typed model.
+  https://verikit.dev
 
 * **ZinaLog** - Log management and monitoring platform for collecting, searching, and analyzing application logs.
   https://www.zinalog.com
+
+* **Chikaima** - A private AI workspace to upload media, chat with your models, and retrieve answers.
+  https://www.chikaima.com
 
 * **DocNgin** - Browser-based document toolkit for editing, converting, signing, compressing, and managing PDFs without creating an account.
   https://www.docngin.com
