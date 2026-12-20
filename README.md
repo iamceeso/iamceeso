@@ -6,7 +6,7 @@ I build systems focused on reliability, billing, authentication, monitoring, and
 
 ### Actively Maintained
 
-* **Press By C** - Website platform. Compose pages from content blocks, check every change before it goes live, and publish on your schedule. https://press.chikaima.com
+* **Press By C** - Website platform. Compose pages from content blocks, check every change before it goes live, and publish on your schedule. https://pressbyc.com
 
 * **VeriKit** - TypeScript-first resource framework for building forms, tables, validation, permissions, APIs, actions, and UI from a single typed model.
   https://verikit.dev
